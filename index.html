@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Dice</title>
+</head>
+<body>
+    <h1>Roll Dice Jackpot</h1>
+    <p class="message">...Roll Dice...</p>
+    <div class="dice">
+        <div class="first-dice">
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot hide"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot hide"></div>
+            </div> 
+        </div>
+
+        <div class="second-dice">
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot hide"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot hide"></div>
+            </div> 
+        </div>
+
+        <div class="first-dice">
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot hide"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot hide"></div>
+            </div> 
+        </div>
+
+        <div class="second-dice">
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot hide"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot hide"></div>
+            </div> 
+        </div>
+
+        <div class="first-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot hide"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+
+        <div class="second-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot hide"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+
+        <div class="first-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot hide"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+
+        <div class="second-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot hide"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+
+        <div class="first-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+
+        <div class="second-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot hide"></div>
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+
+        <div class="first-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+
+        <div class="second-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+
+        <div class="first-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+
+        <div class="second-dice">
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div> 
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            <div class="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div> 
+        </div>
+    </div>
+
+    <p class="timer">Timer: 0 Secs</p>
+    <p class="time-up"></p>
+
+    <div class="button">
+        <button onclick="reset()">NEW GAME</button>
+        <button onclick="startTimer()">START TIMER</button>
+        <button onclick="rollDice()">ROLL DICE</button>
+    </div>
+
+    <p class="jackpots">Jackpots: 0</p>
+    <p class="points">Points: $0</p>
+</body>
+<script src="index.js"></script>
+</html>
